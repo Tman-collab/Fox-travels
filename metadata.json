@@ -1,0 +1,6 @@
+{
+  "name": "Fox Travel Taxis — Victoria Falls Transfers & Local Rides",
+  "description": "Reliable 24/7 Victoria Falls taxi services, VFA airport transfers with live flight tracking, safari lodge shuttles, and cross-border rides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

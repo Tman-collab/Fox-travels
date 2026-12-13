@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-surface: #fcf8fa;
+  --color-surface-card: #ffffff;
+  --color-surface-low: #f6f3f5;
+  --color-surface-mid: #f0edef;
+  --color-surface-high: #eae7e9;
+  --color-surface-highest: #e4e2e4;
+
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-navy: #131b2e;
+  --color-navy-muted: #7c839b;
+
+  --color-amber-brand: #fe932c;
+  --color-amber-deep: #904d00;
+  --color-amber-soft: #ffdcc3;
+  --color-amber-ink: #2f1500;
+
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1da851;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #fcf8fa;
+    color: #0f172a;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, a, input, select {
+    touch-action: manipulation;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
